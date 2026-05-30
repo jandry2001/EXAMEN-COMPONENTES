@@ -1,0 +1,55 @@
+# phpstorm project files
+.idea
+
+# visual studio code project files
+.vscode
+
+# netbeans project files
+nbproject
+
+# zend studio for eclipse project files
+.buildpath
+.project
+.settings
+
+# windows thumbnail cache
+Thumbs.db
+
+# composer vendor dir
+/vendor
+
+# composer itself is not needed
+composer.phar
+
+# Mac DS_Store Files
+.DS_Store
+
+# phpunit itself is not needed
+phpunit.phar
+# local phpunit config
+/phpunit.xml
+
+# Codeception/testing outputs
+tests/_output/*
+tests/_support/_generated
+
+# vagrant folder
+/.vagrant
+
+# Yii2 specific paths
+/runtime/*
+!/runtime/.gitignore
+/web/assets/*
+!/web/assets/.gitignore
+
+# Local config files (containing sensitive info/credentials)
+/config/*-local.php
+
+# Environment configuration files
+.env
+.env.local
+.env.*.local
+
+# User uploads (if you want to keep the directory but ignore uploaded files)
+/uploads/*
+!/uploads/.gitkeep
